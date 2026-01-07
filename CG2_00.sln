@@ -8,6 +8,10 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ソリューション項目", "ソリューション項目", "{2022CB0F-8BAF-F49E-0C48-8EF4C96EC109}"
 	ProjectSection(SolutionItems) = preProject
 		.editorconfig = .editorconfig
+		main.cpp = main.cpp
+		Object3d.hlsli = Object3d.hlsli
+		Object3d.PS.hlsl = Object3d.PS.hlsl
+		Object3d.VS.hlsl = Object3d.VS.hlsl
 		Particle.hlsli = Particle.hlsli
 		Particle.PS.hlsl = Particle.PS.hlsl
 		Particle.VS.hlsl = Particle.VS.hlsl
